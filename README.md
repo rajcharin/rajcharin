@@ -1,8 +1,10 @@
+<div align="center">
+
 ```
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠁⠸⢳⡄⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠃⠀⠀⢸⠸⠀⡠⣄⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⠃⠀⠀⢠⣞⣀⡿⠀⠀⣧⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠃⠀⠀⢠⣞⣀⡿⠀⠀⣧⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⡖⠁⠀⠀⠀⢸⠈⢈⡇⠀⢀⡏⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⡴⠩⢠⡴⠀⠀⠀⠀⠀⠈⡶⠉⠀⠀⡸⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⢀⠎⢠⣇⠏⠀⠀⠀⠀⠀⠀⠀⠁⠀⢀⠄⡇⠀⠀⠀⠀⠀
@@ -17,55 +19,53 @@
 ⠀⠀⠀⡟⡿⢿⡿⠀⠀⠀⠀⠀⠙⠀⠻⢯⢷⣼⠁⠁⠀⠀⠀⠙⢿⡄⡈⢆⠀
 ⠀⠀⠀⠀⡇⣿⡅⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⠦⠀⠀⠀⠀⠀⠀⡇⢹⢿⡀
 ⠀⠀⠀⠀⠁⠛⠓⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠼⠇⠁
-
-╔════════════════════════════════════════╗
-║     🐺 WOLF MODE ACTIVATED 🐺          ║
-║     PREDATOR INSTINCTS ENGAGED         ║
-╚════════════════════════════════════════╝
-
-[SYSTEM INITIALIZED] >> reizen@tech-stack:~$
-[HOWL] >> 🐺 TRACKING CODE PREY 🐺
 ```
+
+# 🐺 WOLF MODE ACTIVATED 🐺
+### **PREDATOR INSTINCTS ENGAGED • THREAT LEVEL: ZERO**
+
+[![Status](https://img.shields.io/badge/SYSTEM-STABLE_✓-00f2fe?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajcharin)
+[![Security](https://img.shields.io/badge/SECURITY-HARDENED_🛡️-00c853?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/rajcharin)
+[![Role](https://img.shields.io/badge/ROLE-DEVSECOPS_TECH_LEAD-7928CA?style=for-the-badge&logo=opsgenie&logoColor=white)](https://github.com/rajcharin)
+
+`[SYSTEM INITIALIZED] >> reizen@tech-stack:~$ [HOWL] >> 🐺 TRACKING CODE PREY 🐺`
+
+</div>
 
 ---
 
-## 🔓 **ACCESS GRANTED**
+### 🔓 **ACCESS GRANTED**
 
-> **Full Stack Developer** | **Security Researcher** | **DevSecOps Developer** | **Platform Engineer** | **SRE Engineer**  
-> *Techlead Building Secure, Scalable Systems*
+> **Full Stack Developer** | **Security Researcher** | **DevSecOps Tech Lead** | **Platform Engineer** | **SRE Lead**  
+> *Architecting Secure, High-Throughput Microservices, Zero-Trust Cloud Networks & AI-Native Workflows*
 
 ---
 
-## 📡 **SYSTEM SPECIFICATIONS**
+## 📡 **TECH ARSENAL & ACTIVE STACK**
 
-```
-┌─────────────────────────────────────────────────────────┐
-│  ACTIVE STACK DEPLOYMENT                                │
-└─────────────────────────────────────────────────────────┘
-```
+<div align="center">
 
-### 🛠️ **Backend Architecture**
-```
-[████████████████████] 100% 
-├─ Java/Kotlin + Spring Boot  ⚙️
-├─ Golang                      🐹
-└─ NestJS                       🪺
-```
+### 🛠️ Languages & Frameworks
+pnpm install • Go • Rust • Java / Kotlin • Spring Boot • Next.js 15 • NestJS • Vue 3 • React Native • Flutter
 
-### 🎨 **Frontend Framework**
-```
-[████████████████████] 100%
-├─ NextJS                      ⚛️
-├─ VueJS                       ⚛️
-└─ React Native                📱
-```
+<br />
 
-### 📦 **Cross-Platform**
-```
-[████████████████████] 100%
-├─ Flutter                     📱
-└─ Rust                        🦀
-```
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=go,rust,java,kotlin,spring,ts,js,nextjs,nest,vue,react,flutter,wasm,html,css" alt="Skill Icons" />
+</a>
+
+<br /><br />
+
+### ☁️ Infrastructure, DevOps & Security Radar
+Docker • Kubernetes / GKE • Terraform • Helm • GitHub Actions • CodeQL • Prometheus • Grafana • Kafka • Redis • PostgreSQL
+
+<br />
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,aws,cloudflare,terraform,githubactions,kafka,postgres,redis,mongodb,prometheus,grafana,linux,bash" alt="DevOps Icons" />
+</a>
+
+</div>
 
 ---
 
@@ -73,31 +73,32 @@
 
 ```
 ╔════════════════════════════════════════════════════════╗
-║  THREAT LEVEL: ZERO | SECURITY: HARDENED              ║
+║  THREAT LEVEL: ZERO | SECURITY: HARDENED 🛡️            ║
 ╠════════════════════════════════════════════════════════╣
 ║                                                        ║
-║  ✓ Secure Architecture Design                         ║
-║  ✓ DevSecOps Pipeline Integration                     ║
-║  ✓ Infrastructure as Code (IaC)                       ║
-║  ✓ Container Orchestration & Deployment               ║
-║  ✓ High Availability & Disaster Recovery              ║
-║  ✓ Performance Optimization & Monitoring              ║
-║  ✓ Team Leadership & Technical Mentorship             ║
+║  ✓ Zero-Trust Architecture & Threat Modeling           ║
+║  ✓ Automated DevSecOps Pipeline Integration (CodeQL)   ║
+║  ✓ Infrastructure as Code (IaC - Terraform & Helm)     ║
+║  ✓ Multi-Cluster Kubernetes (GKE) & Mesh Traffic       ║
+║  ✓ High Availability, Auto-scaling & Disaster Recovery ║
+║  ✓ High-Throughput Microservices (Go / Rust)           ║
+║  ✓ Technical Leadership, Mentorship & Code Standards   ║
 ║                                                        ║
 ╚════════════════════════════════════════════════════════╝
 ```
 
 ---
 
-## 📊 **SYSTEM METRICS**
+## 📊 **SYSTEM TELEMETRY & METRICS**
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajcharin&theme=dracula&hide_border=true&bg_color=0d1117&title_color=00ff00&text_color=00ff00&border_color=30363d)
+<img src="https://github-readme-stats.vercel.app/api?username=rajcharin&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=388bfd&text_color=c9d1d9" alt="Rajcharin's GitHub Stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajcharin&layout=compact&theme=dracula&hide_border=true&bg_color=0d1117&title_color=34d399&text_color=c9d1d9" alt="Top Languages" width="48%" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rajcharin&theme=dracula&hide_border=true&bg_color=0d1117&title_color=00ff00&text_color=00ff00&border_color=30363d&layout=compact)
+<br /><br />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=rajcharin&theme=dracula&hide_border=true&background=0d1117&stroke=00ff00&ring=00ff00&fire=00ff00&currStreakNum=00ff00&dates=00ff00&currStreakLabel=00ff00&sideNums=00ff00&sideLabels=00ff00)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rajcharin&theme=dracula&hide_border=true&background=0d1117&stroke=a855f7&ring=388bfd&fire=ff5f56&currStreakNum=34d399&dates=8b949e" alt="GitHub Streak Stats" width="97%" />
 
 </div>
 
@@ -110,33 +111,15 @@
 │  PROTOCOL STACK                                         │
 ├─────────────────────────────────────────────────────────┤
 │                                                         │
-│  🔹 Microservices Architecture                          │
-│  🔹 Event-Driven Systems                               │
-│  🔹 API Design & Development                           │
-│  🔹 Database Optimization                              │
-│  🔹 Real-time Communication                            │
-│  🔹 System Design & Scalability                        │
-│  🔹 CI/CD Pipeline Automation                          │
-│  🔹 Container Deployment (Docker/K8s)                  │
+│  🔹 Zero-Trust Microservices (Go / Rust / Spring Boot)  │
+│  🔹 Event-Driven Systems (Kafka / NATS / gRPC)          │
+│  🔹 Multi-Agent AI Swarms & Copilot Integrations        │
+│  🔹 Cloud Native Infrastructure & GitOps (ArgoCD/K8s)   │
+│  🔹 High Performance Database Tuning (Postgres/Redis)   │
+│  🔹 Real-time Telemetry & Security Radar Scans          │
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 ```
-
----
-
-## 💻 **TECH ARSENAL**
-
-<div align="center">
-
-| **Language** | **Framework** | **DevOps** | **Tools** |
-|:---:|:---:|:---:|:---:|
-| Java/Kotlin | Spring Boot | Docker | Git |
-| Go | NestJS | Kubernetes | Jenkins |
-| TypeScript | Next.js | CI/CD | GitHub Actions |
-| JavaScript | React | Terraform | Prometheus |
-| Rust | Flutter | Ansible | ELK Stack |
-
-</div>
 
 ---
 
@@ -147,11 +130,11 @@
 ║  CURRENT OPERATIONS                                    ║
 ╠════════════════════════════════════════════════════════╣
 ║                                                        ║
-║  [●] Backend Services          STABLE ✓               ║
-║  [●] Frontend Applications     OPERATIONAL ✓          ║
-║  [●] Infrastructure            HARDENED ✓             ║
-║  [●] Security Protocols        ACTIVE ✓               ║
-║  [●] Team Leadership           ENGAGED ✓              ║
+║  [●] Backend Microservices     STABLE ✓                ║
+║  [●] Frontend Applications     OPERATIONAL ✓           ║
+║  [●] DevSecOps Pipelines       HARDENED 🛡️             ║
+║  [●] Security Radar            ACTIVE ✓                ║
+║  [●] Team Leadership           ENGAGED ✓               ║
 ║                                                        ║
 ╚════════════════════════════════════════════════════════╝
 ```
@@ -166,69 +149,11 @@
 ├─────────────────────────────────────────────────────────┤
 │                                                         │
 │  📧 Email      : rajcharin[@]gmail.com                 │
-│  💼 LinkedIn   : linkedin.com/in/rajcharin             │
-│  🐦 Twitter    : @rajcharin                            │
-│  🌐 Portfolio  : [rcn.bizday.app]                      │
+│  💼 LinkedIn   : https://linkedin.com/in/rajcharin      │
+│  🐦 Twitter    : https://twitter.com/rajcharin          │
+│  🌐 Portfolio  : https://rcn.bizday.app                │
 │                                                         │
 └─────────────────────────────────────────────────────────┘
-```
-
----
-
-## 📜 **SYSTEM LOG**
-
-```
-[2024-11-12] >> System Online
-[ACTIVE]     >> Accepting: Feature Requests, Collaborations, Technical Discussions
-[READY]      >> Open Source Contributions Welcome
-[STATUS]     >> Building Secure, Scalable Solutions
-```
-
----
-
-## 🎓 **KNOWLEDGE BASE**
-
-<details>
-<summary><b>🔓 EXPAND EXPERTISE TREE</b></summary>
-
-### Architecture Patterns
-- Microservices, Event-Driven, CQRS
-- Clean Architecture, DDD
-- API Gateway Patterns
-
-### Security Frameworks
-- OWASP Best Practices
-- Zero Trust Architecture
-- Threat Modeling & Risk Assessment
-
-### Performance Optimization
-- Database Query Optimization
-- Caching Strategies
-- Load Balancing & Scaling
-
-### Team Leadership
-- Agile/Scrum Methodologies
-- Code Review Standards
-- Technical Decision Making
-
-</details>
-
----
-
-## 📈 **CONTRIBUTION GRAPH**
-
-```
-$ git log --oneline --graph --all | head -20
-
-*   [main] Secure deployment pipeline
-│\
-│ * [feature/devsecops] Integration complete
-│/
-*   [release/v2.0] Production ready
-│
-*   [hotfix/security] Vulnerability patched
-│
-*   [develop] Feature branch merge
 ```
 
 ---
@@ -243,11 +168,6 @@ $ git log --oneline --graph --all | head -20
 ╚════════════════════════════════════════════════════════╝
 ```
 
-### ⭐ **If you find this profile useful, star it!**
-
----
-
-**Last Updated:** November 2024  
-**Profile Status:** [🟢 ONLINE]
+*Built with precision • Hardened for security • Powered by Google Antigravity*
 
 </div>
